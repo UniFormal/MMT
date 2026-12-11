@@ -652,7 +652,7 @@ case class CircumfixFunctor_Pattern(override val redefPatAttr: RedefinablePatAtt
 }
 
 /**
- * a traits for exemplification (existance proofs by giving an example)
+ * a traits for exemplification (existence proofs by giving an example)
  * providing one within a proofs, removes the corresponding existential quantifier from the thesis
  */
 sealed trait Exemplifications extends ObjectLevel {
